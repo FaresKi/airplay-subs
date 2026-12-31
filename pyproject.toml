@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airplay-subs"
+version = "0.1.0"
+description = "Zero-dependency local HLS proxy and Safari userscript that inject sideloaded WebVTT/SRT subtitles for Apple AirPlay 2."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["airplay", "hls", "subtitles", "webvtt", "srt", "safari", "m3u8"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://github.com/FaresKi/airplay-subs"
+Repository = "https://github.com/FaresKi/airplay-subs"
+Issues = "https://github.com/FaresKi/airplay-subs/issues"
+
+[project.scripts]
+airplay-subs = "airplay_subs.server:main"
+
+[tool.setuptools.packages.find]
+include = ["airplay_subs*"]
